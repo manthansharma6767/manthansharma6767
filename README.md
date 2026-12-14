@@ -31,7 +31,7 @@ My technical focus centers on **Java, Spring Boot, and Microservices**. I enjoy 
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
   <tr>
