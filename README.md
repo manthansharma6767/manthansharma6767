@@ -8,7 +8,7 @@
 
 > **STATUS:** Architecting resilient backends. Designing microservices. Mastering system design.
 
-----------
+------------
 
 ## 👨‍💻 About Me
 
