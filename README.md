@@ -29,7 +29,7 @@ My technical focus centers on **Java, Spring Boot, and Microservices**. I enjoy 
 - ⚙️ **System Design & Performance** — Mastering low-level and high-level system design patterns, distributed caching, and algorithmic problem solving.
 - 🔬 **Applied Machine Learning** — Analyzing physiological signal datasets (PSG) and deploying predictive models with Python, Scikit-learn, and Streamlit.
 
------
+--------
 
 ##  Featured Projects
 
